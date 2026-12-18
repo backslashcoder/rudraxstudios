@@ -30,4 +30,4 @@ npx vercel --prod
 
 - Replace `hello@rudraxstudios.com` with your real address.
 - Point the social links (`href="#"` in the Contact section) at your profiles.
-- Update the placeholder projects (Trishul, Patang) and the job roles.
+- Update the job roles.

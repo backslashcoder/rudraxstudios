@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudrax Studios — Games Forged in Fire</title>
+  <meta name="description" content="Rudrax Studios is an independent game studio crafting bold, handmade worlds rooted in Indian stories and play." />
+  <meta name="theme-color" content="#0a090d" />
+  <meta property="og:title" content="Rudrax Studios — Games Forged in Fire" />
+  <meta property="og:description" content="An independent game studio crafting bold, handmade worlds rooted in Indian stories and play." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand" aria-label="Rudrax Studios home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <use href="#mark" />
+      </svg>
+      <span>RUDRAX</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#studio">Studio</a>
+      <a href="#games">Games</a>
+      <a href="#craft">Craft</a>
+      <a href="#careers">Careers</a>
+      <a href="#contact" class="btn btn-sm">Get in touch</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-eye" aria-hidden="true">
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="ring r3"></div>
+        <svg class="hero-mark" viewBox="0 0 48 48"><use href="#mark" /></svg>
+      </div>
+
+      <p class="eyebrow reveal">Independent Game Studio · Est. 2026</p>
+      <h1 class="hero-title">
+        <span class="line"><span class="word">Games</span></span>
+        <span class="line"><span class="word">forged in</span></span>
+        <span class="line"><span class="word fire">fire.</span></span>
+      </h1>
+      <p class="hero-sub reveal">
+        Rudrax Studios builds bold, handmade worlds rooted in the stories,
+        streets and playgrounds of India — and made for players everywhere.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#games" class="btn">Explore our games</a>
+        <a href="#studio" class="btn btn-ghost">Meet the studio <span aria-hidden="true">→</span></a>
+      </div>
+
+      <a href="#studio" class="scroll-hint" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Play</span><i>✦</i><span>Destroy</span><i>✦</i><span>Create</span><i>✦</i>
+        <span>Myth</span><i>✦</i><span>Motion</span><i>✦</i><span>Mischief</span><i>✦</i>
+        <span>Play</span><i>✦</i><span>Destroy</span><i>✦</i><span>Create</span><i>✦</i>
+        <span>Myth</span><i>✦</i><span>Motion</span><i>✦</i><span>Mischief</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- STUDIO -->
+    <section class="section studio" id="studio">
+      <div class="section-head">
+        <p class="eyebrow reveal">01 — The Studio</p>
+        <h2 class="reveal">Small team.<br /><span class="muted">Big, loud ideas.</span></h2>
+      </div>
+
+      <div class="studio-grid">
+        <p class="lead reveal">
+          Named for <em>Rudra</em> — the storm that clears the way for something new —
+          we believe great games come from equal parts destruction and creation.
+          We tear ideas down to their core, then rebuild them until they feel
+          impossible to put down.
+        </p>
+
+        <div class="pillars">
+          <article class="pillar reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9Z"/></svg>
+            </div>
+            <h3>Feel first</h3>
+            <p>Every flick, jump and hit is tuned until it feels right in your hands — before we add a single menu.</p>
+          </article>
+          <article class="pillar reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+            </div>
+            <h3>Rooted, not retro</h3>
+            <p>We draw from Indian folklore, games and everyday life, and reimagine them for a modern, global audience.</p>
+          </article>
+          <article class="pillar reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 17 10 11 4 5M12 19h8"/></svg>
+            </div>
+            <h3>Built to last</h3>
+            <p>Deterministic systems, clean tech and fair design — so our games run smooth on any device, for years.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section class="section games" id="games">
+      <div class="section-head">
+        <p class="eyebrow reveal">02 — Our Games</p>
+        <h2 class="reveal">What we're<br /><span class="muted">playing with.</span></h2>
+      </div>
+
+      <article class="game-feature reveal tilt">
+        <div class="game-art goli-art" aria-hidden="true">
+          <div class="chalk-ring"></div>
+          <div class="marble m1"></div>
+          <div class="marble m2"></div>
+          <div class="marble m3"></div>
+          <div class="marble m4"></div>
+          <div class="marble m5"></div>
+          <div class="marble shooter"></div>
+          <div class="aim-line"></div>
+        </div>
+        <div class="game-info">
+          <div class="tags">
+            <span class="tag tag-live">Playable prototype</span>
+            <span class="tag">Browser · 3D</span>
+            <span class="tag">1–4 players</span>
+          </div>
+          <h3>Goli Hodi</h3>
+          <p>
+            The dusty-playground marbles game you grew up with, rebuilt in 3D.
+            Flick your shooter, knock rivals out of the chalk ring, or sink them
+            in the pit. Real physics, cunning bots and pass-and-play for the whole gang.
+          </p>
+          <ul class="game-facts">
+            <li><strong>2</strong><span>Game modes</span></li>
+            <li><strong>9</strong><span>Rival bots</span></li>
+            <li><strong>100%</strong><span>Deterministic physics</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="game-grid">
+        <article class="game-card reveal tilt">
+          <div class="game-art art-storm" aria-hidden="true"><span>?</span></div>
+          <div class="game-card-body">
+            <span class="tag">In development</span>
+            <h3>Project Trishul</h3>
+            <p>A fast, myth-fuelled action brawler. Three prongs. Zero mercy.</p>
+          </div>
+        </article>
+        <article class="game-card reveal tilt">
+          <div class="game-art art-kite" aria-hidden="true"><span>?</span></div>
+          <div class="game-card-body">
+            <span class="tag">Prototyping</span>
+            <h3>Project Patang</h3>
+            <p>Rooftop kite battles across a festival skyline. Cut, dive, survive.</p>
+          </div>
+        </article>
+        <article class="game-card reveal tilt">
+          <div class="game-art art-next" aria-hidden="true"><span>+</span></div>
+          <div class="game-card-body">
+            <span class="tag">Classified</span>
+            <h3>Something wild</h3>
+            <p>We can't say much yet. Follow along and be the first to know.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CRAFT / STATS -->
+    <section class="section craft" id="craft">
+      <div class="section-head">
+        <p class="eyebrow reveal">03 — Craft</p>
+        <h2 class="reveal">How we<br /><span class="muted">make things.</span></h2>
+      </div>
+
+      <ol class="process">
+        <li class="reveal">
+          <span class="step">I</span>
+          <div>
+            <h3>Spark</h3>
+            <p>A tiny, playable toy built in days. If it's not fun as a grey box, it won't be fun with gold paint.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="step">II</span>
+          <div>
+            <h3>Storm</h3>
+            <p>We break it. Playtests, bots, stress tests and honest feedback — then we rebuild what survives.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="step">III</span>
+          <div>
+            <h3>Forge</h3>
+            <p>Art, sound, polish and performance. Every frame and every millisecond earns its place.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="step">IV</span>
+          <div>
+            <h3>Launch</h3>
+            <p>Out into the world — on the web, on mobile, and beyond — and we keep listening long after.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="stats">
+        <div class="stat reveal"><strong data-count="60">0</strong><span>FPS target, always</span></div>
+        <div class="stat reveal"><strong data-count="4">0</strong><span>Titles in the forge</span></div>
+        <div class="stat reveal"><strong data-count="1">0</strong><span>Obsession: fun</span></div>
+        <div class="stat reveal"><strong data-count="0">0</strong><span>Loot boxes. Ever.</span></div>
+      </div>
+    </section>
+
+    <!-- CAREERS -->
+    <section class="section careers" id="careers">
+      <div class="careers-card reveal">
+        <div>
+          <p class="eyebrow">04 — Careers</p>
+          <h2>Bring your fire.</h2>
+          <p class="lead">
+            We're looking for curious engineers, artists, designers and sound
+            makers who care about the tiny details. Remote-friendly, player-obsessed.
+          </p>
+        </div>
+        <ul class="roles">
+          <li><span>Gameplay Engineer</span><em>Three.js · TypeScript</em></li>
+          <li><span>3D / Technical Artist</span><em>Stylised · Real-time</em></li>
+          <li><span>Game Designer</span><em>Systems · Feel</em></li>
+          <li><span>Sound Designer</span><em>Contract</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <p class="eyebrow reveal">05 — Contact</p>
+      <h2 class="contact-title reveal">Let's make<br /><span class="fire">something loud.</span></h2>
+      <p class="hero-sub reveal">Publishers, partners, players and future teammates — our inbox is open.</p>
+      <div class="hero-cta reveal">
+        <a href="mailto:hello@rudraxstudios.com" class="btn btn-lg">hello@rudraxstudios.com</a>
+      </div>
+      <div class="socials reveal">
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="Discord">DC</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" /></svg>
+      <span>RUDRAX STUDIOS</span>
+    </div>
+    <p>© <span id="year">2026</span> Rudrax Studios. All rights reserved.</p>
+    <a href="#top" class="to-top">Back to top ↑</a>
+  </footer>
+
+  <!-- Logo symbol: a trident fused with a third eye -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="fireGrad" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#ff3d1f" />
+        <stop offset=".55" stop-color="#ff7a1a" />
+        <stop offset="1" stop-color="#ffc35a" />
+      </linearGradient>
+      <symbol id="mark" viewBox="0 0 48 48">
+        <path fill="url(#fireGrad)" d="M24 2l4 9h-2.4v9.2c3.6-.8 6.4-3.8 6.9-7.6H30l5-8 5 8h-2.6c-.6 6.9-5.8 12.4-12.4 13.4V30h-2V26C16.4 25 11.2 19.5 10.6 12.6H8l5-8 5 8h-2.5c.5 3.8 3.3 6.8 6.9 7.6V11H20l4-9Z"/>
+        <path fill="url(#fireGrad)" d="M24 31c3.7 0 6.8 2 8.6 4.5-1.8 2.5-4.9 4.5-8.6 4.5s-6.8-2-8.6-4.5C17.2 33 20.3 31 24 31Zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>

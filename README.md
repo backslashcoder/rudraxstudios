@@ -28,6 +28,5 @@ npx vercel --prod
 
 ## Before going live
 
-- Replace `hello@rudraxstudios.com` with your real address.
 - Point the social links (`href="#"` in the Contact section) at your profiles.
 - Update the job roles.

@@ -163,6 +163,44 @@
 
       <div class="game-grid">
         <article class="game-card reveal tilt">
+          <div class="game-art ring-art" aria-hidden="true">
+            <svg viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <radialGradient id="ballGrad" cx=".35" cy=".3" r=".75">
+                  <stop offset="0" stop-color="#ffc2a6" />
+                  <stop offset=".25" stop-color="#f4512f" />
+                  <stop offset="1" stop-color="#8f1a0c" />
+                </radialGradient>
+                <pattern id="bricks" width="36" height="24" patternUnits="userSpaceOnUse">
+                  <path fill="#857440" d="M0 0h36v24H0Z" />
+                  <path fill="none" stroke="#584b26" stroke-width="2" d="M0 1h36M0 13h36M9 1v12M27 13v12" />
+                </pattern>
+              </defs>
+              <path fill="#1c6a45" d="M0 110 90 60l80 46 90-40 110 44 90-52 100 50 80-30v152H0Z" />
+              <path fill="#0f4a30" d="M0 150q90-40 180-8t180-4 160 2 120-10v110H0Z" />
+              <path fill="url(#bricks)" d="M0 198h640v42H0ZM150 0h36v198h-36ZM454 0h36v198h-36Z" />
+              <path fill="#5fae4a" d="M0 196h640v5H0Z" />
+              <g class="gold-ring" fill="none" stroke="#ffd75e" stroke-width="7" stroke-linecap="round">
+                <path d="M320 84a17 44 0 0 1 0 88" />
+              </g>
+              <g class="ball-x"><circle class="ball-y" cx="215" cy="180" r="16" fill="url(#ballGrad)" /></g>
+              <g class="gold-ring" fill="none" stroke="#ffe9a0" stroke-width="7" stroke-linecap="round">
+                <path d="M320 84a17 44 0 0 0 0 88" />
+              </g>
+            </svg>
+          </div>
+          <div class="game-card-body">
+            <div class="tags">
+              <span class="tag tag-live">Play now</span>
+              <span class="tag">Browser</span>
+              <span class="tag">Platformer</span>
+            </div>
+            <h3>Ringbound</h3>
+            <p>Bounce through the ruins, thread every ring and open the gate. Three jungle temples, one glossy ball, and a par time to beat.</p>
+            <a class="play-link" href="https://ringbound.vercel.app/" target="_blank" rel="noopener">Play Ringbound <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="game-card reveal tilt">
           <div class="game-art kage-art" aria-hidden="true">
             <svg viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
               <circle class="kage-moon" cx="320" cy="92" r="62" />
@@ -282,7 +320,7 @@
 
       <div class="stats">
         <div class="stat reveal"><strong data-count="60">0</strong><span>FPS target, always</span></div>
-        <div class="stat reveal"><strong data-count="5">0</strong><span>Titles in the forge</span></div>
+        <div class="stat reveal"><strong data-count="6">0</strong><span>Titles in the forge</span></div>
         <div class="stat reveal"><strong data-count="1">0</strong><span>Obsession: fun</span></div>
         <div class="stat reveal"><strong data-count="0">0</strong><span>Loot boxes. Ever.</span></div>
       </div>

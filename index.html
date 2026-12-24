@@ -128,35 +128,46 @@
       </div>
 
       <article class="game-feature reveal tilt">
-        <div class="game-art goli-art" aria-hidden="true">
-          <div class="chalk-ring"></div>
-          <div class="marble m1"></div>
-          <div class="marble m2"></div>
-          <div class="marble m3"></div>
-          <div class="marble m4"></div>
-          <div class="marble m5"></div>
-          <div class="marble shooter"></div>
-          <div class="aim-line"></div>
+        <div class="game-art kage-art" aria-hidden="true">
+          <svg viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
+            <circle class="kage-moon" cx="320" cy="92" r="62" />
+            <path fill="#34507a" d="M0 190 110 120l70 34 130-84 120 80 80-38 130 74v54H0Z" />
+            <!-- gate -->
+            <g fill="#5e1620">
+              <path d="M176 34q144 16 288 0l6 16q-150 14-300 0Z" />
+              <path d="M196 72h248v10H196Z" />
+              <path d="M216 48h14l4 160h-22ZM410 48h14l4 160h-22Z" />
+            </g>
+            <path fill="#0a101c" d="M0 206h640v34H0Z" />
+            <!-- warrior -->
+            <g class="kage-hero" fill="none" stroke="#06080d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+              <path class="kage-scarf" fill="#d8233a" stroke="none" d="M318 120q-24-4-40 8t-32 4q12 16 34 12t40-14Z" />
+              <path d="M320 122v42M320 164l-20 20-8 22M320 164l22 18 4 24M320 130l22 14 16-8M320 130l18 20 20-14" />
+              <circle cx="321" cy="106" r="12" fill="#06080d" stroke="none" />
+              <path stroke="#dfe9f5" stroke-width="3" d="M358 136 414 98" />
+            </g>
+          </svg>
+          <div class="kage-rain"></div>
+          <div class="kage-slash"></div>
         </div>
         <div class="game-info">
           <div class="tags">
-            <span class="tag tag-live">Playable prototype</span>
-            <span class="tag">Browser · 3D</span>
-            <span class="tag">1–4 players</span>
+            <span class="tag tag-live">Play now</span>
+            <span class="tag">Browser</span>
+            <span class="tag">Stickman action</span>
           </div>
-          <h3>Goli Hodi</h3>
+          <h3>Kagefall</h3>
           <p>
-            The dusty-playground marbles game you grew up with, rebuilt in 3D.
-            Flick your shooter, knock rivals out of the chalk ring, or sink them
-            in the pit. Real physics, cunning bots and pass-and-play for the whole gang.
+            One blade. One gate. One night of rain. Slash, kick, guard and roll
+            your stickman warrior through five waves of enemies.
           </p>
           <ul class="game-facts">
-            <li><strong>2</strong><span>Game modes</span></li>
-            <li><strong>9</strong><span>Rival bots</span></li>
-            <li><strong>100%</strong><span>Deterministic physics</span></li>
+            <li><strong>5</strong><span>Enemy waves</span></li>
+            <li><strong>3</strong><span>Difficulty levels</span></li>
+            <li><strong>1</strong><span>Blade</span></li>
           </ul>
           <div class="game-play">
-            <a class="btn" href="https://golihodi.vercel.app/" target="_blank" rel="noopener">Play Goli Hodi <span aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://kagefall.vercel.app/" target="_blank" rel="noopener">Play Kagefall <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -201,37 +212,25 @@
           </div>
         </article>
         <article class="game-card reveal tilt">
-          <div class="game-art kage-art" aria-hidden="true">
-            <svg viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
-              <circle class="kage-moon" cx="320" cy="92" r="62" />
-              <path fill="#34507a" d="M0 190 110 120l70 34 130-84 120 80 80-38 130 74v54H0Z" />
-              <!-- gate -->
-              <g fill="#5e1620">
-                <path d="M176 34q144 16 288 0l6 16q-150 14-300 0Z" />
-                <path d="M196 72h248v10H196Z" />
-                <path d="M216 48h14l4 160h-22ZM410 48h14l4 160h-22Z" />
-              </g>
-              <path fill="#0a101c" d="M0 206h640v34H0Z" />
-              <!-- warrior -->
-              <g class="kage-hero" fill="none" stroke="#06080d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-                <path class="kage-scarf" fill="#d8233a" stroke="none" d="M318 120q-24-4-40 8t-32 4q12 16 34 12t40-14Z" />
-                <path d="M320 122v42M320 164l-20 20-8 22M320 164l22 18 4 24M320 130l22 14 16-8M320 130l18 20 20-14" />
-                <circle cx="321" cy="106" r="12" fill="#06080d" stroke="none" />
-                <path stroke="#dfe9f5" stroke-width="3" d="M358 136 414 98" />
-              </g>
-            </svg>
-            <div class="kage-rain"></div>
-            <div class="kage-slash"></div>
+          <div class="game-art goli-art" aria-hidden="true">
+            <div class="chalk-ring"></div>
+            <div class="marble m1"></div>
+            <div class="marble m2"></div>
+            <div class="marble m3"></div>
+            <div class="marble m4"></div>
+            <div class="marble m5"></div>
+            <div class="marble shooter"></div>
+            <div class="aim-line"></div>
           </div>
           <div class="game-card-body">
             <div class="tags">
               <span class="tag tag-live">Play now</span>
-              <span class="tag">Browser</span>
-              <span class="tag">Stickman action</span>
+              <span class="tag">Browser · 3D</span>
+              <span class="tag">1–4 players</span>
             </div>
-            <h3>Kagefall</h3>
-            <p>One blade. One gate. One night of rain. Slash, kick, guard and roll your stickman warrior through five waves, on three difficulty levels.</p>
-            <a class="play-link" href="https://kagefall.vercel.app/" target="_blank" rel="noopener">Play Kagefall <span aria-hidden="true">↗</span></a>
+            <h3>Goli Hodi</h3>
+            <p>The playground marbles game you grew up with, rebuilt in 3D. Knock rivals out of the chalk ring or sink them in the pit, against bots or friends.</p>
+            <a class="play-link" href="https://golihodi.vercel.app/" target="_blank" rel="noopener">Play Goli Hodi <span aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="game-card reveal tilt">
